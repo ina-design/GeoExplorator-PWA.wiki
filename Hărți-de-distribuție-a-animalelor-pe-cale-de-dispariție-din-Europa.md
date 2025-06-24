@@ -5,7 +5,7 @@ Această pagină prezintă informații despre distribuția geografică a animale
  1. Zimbrul European (Bison bonasus)
 - **Distribuție:** Zone împădurite din Europa Centrală și de Est: Polonia (Pădurea Białowieża), România (Munții Carpați), Ucraina, Belarus și Rusia de vest.
 - **Harta de distribuție:**  
-  ![Zimbru - Distribuție]
+  [Zimbru - Distribuție]
   (https://upload.wikimedia.org/wikipedia/commons/5/5f/European_bison_distribution_map_2019.png)
 
 2. Lupul (Canis lupus)
@@ -21,14 +21,16 @@ Această pagină prezintă informații despre distribuția geografică a animale
 ### 4. Ursul brun (Ursus arctos)
 - **Distribuție:** Munții Carpați, Alpi, Pirinei, Peninsula Balcanică, Rusia.
 - **Harta de distribuție:**  
-  ![Urs brun - Distribuție](https://upload.wikimedia.org/wikipedia/commons/5/5e/Ursus_arctos_map.png)
+  [Urs brun - Distribuție]
+  (https://upload.wikimedia.org/wikipedia/commons/5/5e/Ursus_arctos_map.png)
 
 5. Sturionii (Acipenseridae)
 - **Distribuție:** Fluviul Dunărea, râuri din Europa de Est și Sud-Est, zone litorale ale Mării Negre și Caspice.
 - **Harta de distribuție:**  
-  ![Sturioni - Distribuție](https://upload.wikimedia.org/wikipedia/commons/4/41/Acipenser_sturio_map.png)
+  [Sturioni - Distribuție]
+  (https://upload.wikimedia.org/wikipedia/commons/4/41/Acipenser_sturio_map.png)
 
----
+
 
  Planuri de conservare
 
