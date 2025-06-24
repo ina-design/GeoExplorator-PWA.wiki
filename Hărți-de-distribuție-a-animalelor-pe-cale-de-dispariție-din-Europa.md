@@ -5,7 +5,8 @@ Această pagină prezintă informații despre distribuția geografică a animale
  1. Zimbrul European (Bison bonasus)
 - **Distribuție:** Zone împădurite din Europa Centrală și de Est: Polonia (Pădurea Białowieża), România (Munții Carpați), Ucraina, Belarus și Rusia de vest.
 - **Harta de distribuție:**  
-  ![Zimbru - Distribuție](https://upload.wikimedia.org/wikipedia/commons/5/5f/European_bison_distribution_map_2019.png)
+  ![Zimbru - Distribuție]
+  (https://upload.wikimedia.org/wikipedia/commons/5/5f/European_bison_distribution_map_2019.png)
 
 2. Lupul (Canis lupus)
 - **Distribuție:** Prezent în Munții Carpați, Alpi, Peninsula Iberică, Italia, Peninsula Balcanică, Scandinavia și Rusia.
