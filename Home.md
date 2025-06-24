@@ -1,1 +1,2 @@
-Welcome to the GeoExplorator-PWA wiki!
+
+https://ina-design.github.io/GeoExplorator-PWA/
