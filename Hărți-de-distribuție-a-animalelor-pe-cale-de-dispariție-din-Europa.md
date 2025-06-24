@@ -11,12 +11,14 @@ Această pagină prezintă informații despre distribuția geografică a animale
 2. Lupul (Canis lupus)
 - **Distribuție:** Prezent în Munții Carpați, Alpi, Peninsula Iberică, Italia, Peninsula Balcanică, Scandinavia și Rusia.
 - **Harta de distribuție:**  
-  ![Lup - Distribuție](https://upload.wikimedia.org/wikipedia/commons/7/7e/Canis_lupus_range_map.png)
+  [Lup - Distribuție]
+  (https://upload.wikimedia.org/wikipedia/commons/7/7e/Canis_lupus_range_map.png)
 
 ### 3. Linxul eurasiatic (Lynx lynx)
 - **Distribuție:** Carpați, Alpi, Scandinavia, regiuni izolate din Europa Centrală și de Est.
 - **Harta de distribuție:**  
-  ![Linx - Distribuție](https://upload.wikimedia.org/wikipedia/commons/8/8d/Lynx_lynx_distribution.png)
+  [Linx - Distribuție]
+  (https://upload.wikimedia.org/wikipedia/commons/8/8d/Lynx_lynx_distribution.png)
 
 ### 4. Ursul brun (Ursus arctos)
 - **Distribuție:** Munții Carpați, Alpi, Pirinei, Peninsula Balcanică, Rusia.
